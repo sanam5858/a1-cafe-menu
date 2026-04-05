@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant Menu</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Georgia', serif;
+            background: linear-gradient(135deg, #e91e63 0%, #ff6b9d 50%, #ff9966 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .menu-container {
+            background: #f5f5f5;
+            width: 100%;
+            max-width: 600px;
+            padding: 50px 40px;
+            border-radius: 8px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+        }
+
+        .menu-title {
+            font-family: 'Brush Script MT', cursive;
+            font-size: 72px;
+            text-align: center;
+            margin-bottom: 10px;
+            color: #333;
+        }
+
+        .menu-hours {
+            text-align: center;
+            font-size: 14px;
+            color: #999;
+            font-style: italic;
+            margin-bottom: 40px;
+        }
+
+        .section-title {
+            font-size: 20px;
+            font-weight: bold;
+            color: #333;
+            margin-bottom: 20px;
+            border-bottom: 2px solid #333;
+            padding-bottom: 5px;
+        }
+
+        .menu-item {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 25px;
+        }
+
+        .item-info {
+            flex: 1;
+        }
+
+        .item-name {
+            font-size: 18px;
+            font-weight: bold;
+            color: #333;
+            margin-bottom: 5px;
+        }
+
+        .item-description {
+            font-size: 13px;
+            color: #666;
+            font-style: italic;
+            line-height: 1.4;
+        }
+
+        .item-price {
+            font-size: 16px;
+            color: #333;
+            font-weight: bold;
+            margin-left: 20px;
+            white-space: nowrap;
+        }
+
+        .menu-section {
+            margin-bottom: 40px;
+        }
+    </style>
+</head>
+<body>
+    <div class="menu-container">
+        <h1 class="menu-title">Menu</h1>
+        <p class="menu-hours">Open from 8am to 9pm every day</p>
+
+        <div class="menu-section">
+            <h2 class="section-title">Sandwiches and wraps</h2>
+            
+            <div class="menu-item">
+                <div class="item-info">
+                    <div class="item-name">Ham and Cheese</div>
+                    <div class="item-description">Cooked ham, cheddar cheese slices, wholemeal bread</div>
+                </div>
+                <div class="item-price">£2.95</div>
+            </div>
+
+            <div class="menu-item">
+                <div class="item-info">
+                    <div class="item-name">Hummus and Feta</div>
+                    <div class="item-description">Roasted red pepper hummus, feta, salad, rye bread</div>
+                </div>
+                <div class="item-price">£3.95</div>
+            </div>
+
+            <div class="menu-item">
+                <div class="item-info">
+                    <div class="item-name">Egg classic</div>
+                    <div class="item-description">Free range eggs, mayo, malted granary bread</div>
+                </div>
+                <div class="item-price">£1.95</div>
+            </div>
+
+            <div class="menu-item">
+                <div class="item-info">
+                    <div class="item-name">Chicken wrap</div>
+                    <div class="item-description">Chargrilled chicken, garlic mayo, shredded lettuce, plain wrap</div>
+                </div>
+                <div class="item-price">£1.95</div>
+            </div>
+        </div>
+
+        <div class="menu-section">
+            <h2 class="section-title">Soups</h2>
+            
+            <div class="menu-item">
+                <div class="item-info">
+                    <div class="item-name">Carrot and coriander</div>
+                    <div class="item-description">Warming carrot and coriander seed soup with spices</div>
+                </div>
+                <div class="item-price">£2.50</div>
+            </div>
+
+            <div class="menu-item">
+                <div class="item-info">
+                    <div class="item-name">Lentil</div>
+                    <div class="item-description">Hearty red lentil soup with a dash of sour cream</div>
+                </div>
+                <div class="item-price">£2.50</div>
+            </div>
+
+            <div class="menu-item">
+                <div class="item-info">
+                    <div class="item-name">Tomato</div>
+                    <div class="item-description">Homemade organic roasted tomato soup</div>
+                </div>
+                <div class="item-price">£2.50</div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
